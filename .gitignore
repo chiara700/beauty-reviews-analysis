@@ -1,0 +1,11 @@
+# Dataset scaricato: troppo grande per GitHub (vedi README per scaricarlo)
+data/raw/*
+!data/raw/.gitkeep
+
+# File di sistema del Mac
+.DS_Store
+
+# File temporanei di Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
